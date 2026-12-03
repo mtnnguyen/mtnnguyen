@@ -1,4 +1,4 @@
-# 👋 Hello!
+# 👋 Hello! ![Profile views](https://komarev.com/ghpvc/?username=mtnnguyen&label=Profile%20views&color=0e75b6&style=flat)
 
 ### 🎓 About Me
 I'm a **third-year Data Science and Statistics student** at the **University of Toronto**, passionate about becoming a real data scientist to solve real-world problems. I'm proficient in **Python**, **SQL**, cloud technologies, and communication, actively exploring the fields of **data** and **sports analysis**.
